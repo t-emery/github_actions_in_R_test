@@ -1,14 +1,14 @@
 name,url,description,stars,forks,open_issues
-quarto-cli,https://github.com/quarto-dev/quarto-cli,Open-source scientific and technical publishing system built on Pandoc.,6222,496,1976
-quarto,https://github.com/quarto-dev/quarto,Quarto open-source scientific and technical publishing system,666,70,407
+quarto-cli,https://github.com/quarto-dev/quarto-cli,Open-source scientific and technical publishing system built on Pandoc.,6224,496,1976
+quarto,https://github.com/quarto-dev/quarto,Quarto open-source scientific and technical publishing system,666,71,408
 quarto-nvim,https://github.com/quarto-dev/quarto-nvim,Quarto mode for Neovim,536,21,6
-quarto-web,https://github.com/quarto-dev/quarto-web,Quarto website,409,1027,45
-q2,https://github.com/quarto-dev/q2,q2 is the experimental implementation of Quarto 2 in Rust.,320,23,118
+quarto-web,https://github.com/quarto-dev/quarto-web,Quarto website,409,1028,45
+q2,https://github.com/quarto-dev/q2,q2 is the experimental implementation of Quarto 2 in Rust.,321,23,113
 quarto-actions,https://github.com/quarto-dev/quarto-actions,NA,292,65,39
 shinylive,https://github.com/quarto-ext/shinylive,Quarto extension to embed Shinylive for Python applications,179,11,45
 quarto-r,https://github.com/quarto-dev/quarto-r,R interface to quarto-cli,160,29,42
 quarto-emacs,https://github.com/quarto-dev/quarto-emacs,An emacs mode for quarto: https://quarto.org,156,19,16
-fontawesome,https://github.com/quarto-ext/fontawesome,Use Font Awesome icons in HTML and PDF documents.,152,12,12
+fontawesome,https://github.com/quarto-ext/fontawesome,Use Font Awesome icons in HTML and PDF documents.,153,12,12
 typst-templates,https://github.com/quarto-ext/typst-templates,Repository of Typst templates for Quarto,114,20,4
 quarto-vscode,https://github.com/quarto-dev/quarto-vscode,Quarto extension for VS Code,113,12,0
 elsevier,https://github.com/quarto-journals/elsevier,Quarto template for Elsevier Journals,102,33,23
@@ -30,7 +30,7 @@ acm,https://github.com/quarto-journals/acm,Quarto template for the Association o
 quarto-sublime,https://github.com/quarto-dev/quarto-sublime,NA,22,5,7
 bluesky-comments,https://github.com/quarto-ext/bluesky-comments,A Quarto Shortcode Extension to Embed Comments from Bluesky,22,2,5
 manuscript-template-vscode,https://github.com/quarto-ext/manuscript-template-vscode,NA,22,8,0
-attribution,https://github.com/quarto-ext/attribution,Display attribution text sideways along the right edge of Revealjs slides.,22,0,5
+attribution,https://github.com/quarto-ext/attribution,Display attribution text sideways along the right edge of Revealjs slides.,22,1,5
 quarto-julia,https://github.com/quarto-dev/quarto-julia,Julia interface to quarto-cli,17,1,7
 netlify-plugin-quarto,https://github.com/quarto-dev/netlify-plugin-quarto,NA,16,1,5
 jasa,https://github.com/quarto-journals/jasa,Quarto template for the American Statistical Association Journals,16,8,1

@@ -1,9 +1,9 @@
 name,url,description,stars,forks,open_issues
-quarto-cli,https://github.com/quarto-dev/quarto-cli,Open-source scientific and technical publishing system built on Pandoc.,6229,497,1977
-quarto,https://github.com/quarto-dev/quarto,Quarto open-source scientific and technical publishing system,667,71,408
+quarto-cli,https://github.com/quarto-dev/quarto-cli,Open-source scientific and technical publishing system built on Pandoc.,6236,498,1980
+quarto,https://github.com/quarto-dev/quarto,Quarto open-source scientific and technical publishing system,668,71,405
 quarto-nvim,https://github.com/quarto-dev/quarto-nvim,Quarto mode for Neovim,536,21,6
-quarto-web,https://github.com/quarto-dev/quarto-web,Quarto website,409,1028,46
-q2,https://github.com/quarto-dev/q2,q2 is the experimental implementation of Quarto 2 in Rust.,321,23,113
+quarto-web,https://github.com/quarto-dev/quarto-web,Quarto website,409,1028,44
+q2,https://github.com/quarto-dev/q2,"Quarto 2: a faster, more collaborative major new version of Quarto",321,23,114
 quarto-actions,https://github.com/quarto-dev/quarto-actions,NA,292,65,39
 shinylive,https://github.com/quarto-ext/shinylive,Quarto extension to embed Shinylive for Python applications,179,11,45
 quarto-r,https://github.com/quarto-dev/quarto-r,R interface to quarto-cli,161,29,42
@@ -54,6 +54,7 @@ typst-gather,https://github.com/quarto-dev/typst-gather,tool for caching all typ
 quarto-pub-subdomain-site,https://github.com/quarto-dev/quarto-pub-subdomain-site,The [subdomain].quarto.pub website,1,0,0
 package_control_channel,https://github.com/quarto-dev/package_control_channel,Default channel file for Package Control. Follow the directions at:,1,1,0
 vscode-markdown-tm-grammar,https://github.com/quarto-dev/vscode-markdown-tm-grammar,VS Code built-in markdown extension's Textmate grammar,1,0,0
+quarto-cli-metrics,https://github.com/quarto-dev/quarto-cli-metrics,Quarto Dashboard of Quarto CLI repository activities,0,0,2
 quarto-pandoc-resources,https://github.com/quarto-dev/quarto-pandoc-resources,"Pandoc-side resources shared by Quarto 1 and Quarto 2: Lua filters, pandoc data directory, Typst template partials, and per-implementation filter assemblies",0,0,0
 homebrew-tap,https://github.com/quarto-dev/homebrew-tap,Homebrew tap for Quarto tools (brew install quarto-dev/tap/q2),0,0,0
 pagefind,https://github.com/quarto-dev/pagefind,Static low-bandwidth search at scale,0,0,0

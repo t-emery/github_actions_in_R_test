@@ -1,9 +1,9 @@
 name,url,description,stars,forks,open_issues
-quarto-cli,https://github.com/quarto-dev/quarto-cli,Open-source scientific and technical publishing system built on Pandoc.,6255,500,1983
-quarto,https://github.com/quarto-dev/quarto,Quarto open-source scientific and technical publishing system,669,72,403
-quarto-nvim,https://github.com/quarto-dev/quarto-nvim,Quarto mode for Neovim,535,21,6
-quarto-web,https://github.com/quarto-dev/quarto-web,Quarto website,409,1030,39
-q2,https://github.com/quarto-dev/q2,"Quarto 2: a faster, more collaborative major new version of Quarto",329,23,136
+quarto-cli,https://github.com/quarto-dev/quarto-cli,Open-source scientific and technical publishing system built on Pandoc.,6261,500,1986
+quarto,https://github.com/quarto-dev/quarto,Quarto open-source scientific and technical publishing system,669,72,405
+quarto-nvim,https://github.com/quarto-dev/quarto-nvim,Quarto mode for Neovim,536,21,6
+quarto-web,https://github.com/quarto-dev/quarto-web,Quarto website,409,1031,42
+q2,https://github.com/quarto-dev/q2,"Quarto 2: a faster, more collaborative major new version of Quarto",331,23,147
 quarto-actions,https://github.com/quarto-dev/quarto-actions,NA,291,65,39
 shinylive,https://github.com/quarto-ext/shinylive,Quarto extension to embed Shinylive for Python applications,178,11,45
 quarto-r,https://github.com/quarto-dev/quarto-r,R interface to quarto-cli,160,29,42

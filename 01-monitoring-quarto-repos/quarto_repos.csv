@@ -1,9 +1,9 @@
 name,url,description,stars,forks,open_issues
-quarto-cli,https://github.com/quarto-dev/quarto-cli,Open-source scientific and technical publishing system built on Pandoc.,6294,506,1982
-quarto,https://github.com/quarto-dev/quarto,Quarto open-source scientific and technical publishing system,669,75,390
+quarto-cli,https://github.com/quarto-dev/quarto-cli,Open-source scientific and technical publishing system built on Pandoc.,6297,505,1985
+quarto,https://github.com/quarto-dev/quarto,Quarto open-source scientific and technical publishing system,670,75,386
 quarto-nvim,https://github.com/quarto-dev/quarto-nvim,Quarto mode for Neovim,535,21,6
-quarto-web,https://github.com/quarto-dev/quarto-web,Quarto website,411,1037,25
-q2,https://github.com/quarto-dev/q2,"Quarto 2: a faster, more collaborative major new version of Quarto",357,28,130
+quarto-web,https://github.com/quarto-dev/quarto-web,Quarto website,411,1036,24
+q2,https://github.com/quarto-dev/q2,"Quarto 2: a faster, more collaborative major new version of Quarto",360,29,137
 quarto-actions,https://github.com/quarto-dev/quarto-actions,NA,291,65,39
 shinylive,https://github.com/quarto-ext/shinylive,Quarto extension to embed Shinylive for Python applications,178,11,45
 quarto-r,https://github.com/quarto-dev/quarto-r,R interface to quarto-cli,160,29,42
@@ -21,7 +21,7 @@ quarto-examples,https://github.com/quarto-dev/quarto-examples,A repository of se
 pointer,https://github.com/quarto-ext/pointer,A very simple RevealJS plugin extension that adds support for switching the cursor to a 'pointer' style element while presenting.,40,6,1
 latex-environment,https://github.com/quarto-ext/latex-environment,Quarto extension to output custom LaTeX environments.,38,6,8
 quarto-markdown,https://github.com/quarto-dev/quarto-markdown,Standalone front-end parser for Quarto Markdown. NOT READY FOR PRODUCTION USE,37,2,29
-jupyterlab-quarto,https://github.com/quarto-dev/jupyterlab-quarto,Quarto JupyterLab Extension,30,7,17
+jupyterlab-quarto,https://github.com/quarto-dev/jupyterlab-quarto,Quarto JupyterLab Extension,30,7,18
 manuscript-template-rstudio,https://github.com/quarto-ext/manuscript-template-rstudio,NA,26,18,2
 quarto-python,https://github.com/quarto-dev/quarto-python,Python interface to quarto-cli,25,8,9
 jss,https://github.com/quarto-journals/jss,Quarto template for the Journal of Statistical Software,25,7,6
